@@ -29,6 +29,10 @@ Quartus Prime 17.0.2 Lite for the DE10-nano.
 
 ## History
 
+- `Arcade-DreamWorld_20261212.rbf`: MiSTer framework (`sys/`) updated to the current template
+  (`hps_io`'s analog triggers and optional force feedback, the triple-buffered `arcade_video`
+  fix, registered analog audio pins); worst `clk_sys` setup slack +5.128 ns. No core changes.
+
 - `Arcade-DreamWorld_20261017.rbf`: first release, built from `27e1ee0` (fitter seed default, every
   clock met, worst `clk_sys` setup slack +4.873 ns). All seven sets, with sound.
 
